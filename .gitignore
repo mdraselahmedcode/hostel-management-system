@@ -1,6 +1,5 @@
 # PHP
 vendor/
-.env
 *.log
 *.lock
 composer.lock
@@ -11,3 +10,4 @@ node_modules/
 # System Files
 .DS_Store
 Thumbs.db
+config.bat
